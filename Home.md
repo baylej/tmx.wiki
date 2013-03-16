@@ -19,7 +19,7 @@ You can disable XML support by setting `WANT_XML` to *off*, the same way with `W
 
 ### On windows :
 
-See the [Building on windows](Building-on-windows) wiki page.
+See the [Building on windows](wiki/Building-on-windows) wiki page.
 
 ## Usage
 
