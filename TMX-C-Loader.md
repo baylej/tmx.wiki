@@ -1,0 +1,39 @@
+Loads **.tmx** [tiled](http://mapeditor.org) maps in you games.
+
+## Dependencies
+
+This project depends on [Zlib](http://zlib.net/), [yajl](http://lloyd.github.com/yajl/) and [LibXml2](http://xmlsoft.org).
+
+## Compiling
+This project uses [cmake](http://cmake.org) as a *build system* builder.
+You can either use cmake or cmake-gui.
+
+You can disable XML support by setting `WANT_XML` to *off*, the same way with `WANT_JSON` you can disable JSON support.
+
+### On linux :
+
+    mkdir build
+    cd build
+    cmake ..
+    make && make install
+
+### On windows :
+
+See the [Building on windows](Building-on-windows) wiki page.
+
+## Usage
+
+```c
+#include <tmx/tmx.h>
+
+int main(void) {
+  tmx_map map = tmx_load("path/map.tmx");
+  if (!map) {
+    tmx_perror("tmx_load");
+    return 1;
+  }
+  /* ... */
+  tmx_free(map);
+  return 0;
+}
+```
