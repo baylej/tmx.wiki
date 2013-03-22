@@ -2,6 +2,8 @@
 
 ## LibXML2
 
+This explain how to build LibXML2 to fit tmx's needs. It removes a lot of LibXML2's functionalities to make a lighter archive.
+
  1. Download [LibXML2](ftp://xmlsoft.org/libxml2/)
  2. untar (use [7zip](http://7-zip.org/))
  3. Open a command prompt in the `win32` subdir
