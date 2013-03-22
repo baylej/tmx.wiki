@@ -2,7 +2,7 @@ Loads **.tmx** [tiled](http://mapeditor.org) maps in you games.
 
 ## Dependencies
 
-This project depends on [Zlib](http://zlib.net/), [yajl](http://lloyd.github.com/yajl/) and [LibXml2](http://xmlsoft.org).
+This project depends on [Zlib](http://zlib.net/), [Jansson](http://www.digip.org/jansson/) and [LibXml2](http://xmlsoft.org).
 
 ## Compiling
 This project uses [cmake](http://cmake.org) as a *build system* builder.
