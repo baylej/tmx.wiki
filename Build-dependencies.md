@@ -8,12 +8,12 @@
 
 ### nmake
 
-    cscript configure.js trio=no ftp=no http=no html=no c14n=no catalog=no docb=no xpath=yes xptr=no xinclude=no iconv=no icu=no iso8859x=no zlib=no lzma=no debug=no xml_debug=no mem_debug=no run_debug=no schemas=no schematron=no regexps=no modules=no tree=no reader=yes writer=no walker=no pattern=no push=yes valid=no sax1=no legacy=no output=yes python=no
+    cscript configure.js trio=no ftp=no http=no html=no c14n=no catalog=no docb=no xpath=yes xptr=no xinclude=no iconv=no icu=no iso8859x=no zlib=no lzma=no debug=no xml_debug=no mem_debug=no run_debug=no schemas=no schematron=no regexps=no modules=no tree=no reader=yes writer=yes walker=no pattern=no push=yes valid=no sax1=no legacy=no output=yes python=no
     nmake /F Makefile.msvc
 
 ### mingw
 
-    cscript configure.js trio=no ftp=no http=no html=no c14n=no catalog=no docb=no xpath=yes xptr=no xinclude=no iconv=no icu=no iso8859x=no zlib=no lzma=no debug=no xml_debug=no mem_debug=no run_debug=no schemas=no schematron=no regexps=no modules=no tree=no reader=yes writer=no walker=no pattern=no push=yes valid=no sax1=no legacy=no output=yes python=no compiler=mingw
+    cscript configure.js trio=no ftp=no http=no html=no c14n=no catalog=no docb=no xpath=yes xptr=no xinclude=no iconv=no icu=no iso8859x=no zlib=no lzma=no debug=no xml_debug=no mem_debug=no run_debug=no schemas=no schematron=no regexps=no modules=no tree=no reader=yes writer=yes walker=no pattern=no push=yes valid=no sax1=no legacy=no output=yes python=no compiler=mingw
     make -f Makefile.mingw
 
 ### Advanced
