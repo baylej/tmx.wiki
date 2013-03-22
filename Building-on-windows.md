@@ -5,7 +5,7 @@
 You need [cmake](http://cmake.org) to generate project files/makefile.  
 Dependencies : [Zlib](http://zlib.net/), [Jansson](http://www.digip.org/jansson/) and [LibXml2](http://xmlsoft.org).  
 Binaries for windows are available :
- * [MSVS 10](http://bayle.jonathan.free.fr/f/deps-msvc10.zip)
+ * [MSVS 10](http://bayle.jonathan.free.fr/f/deps-msvc10.zip) (MD)
  * [MinGW 4.6.2](http://bayle.jonathan.free.fr/f/deps-mingw4_6_2.zip)
 
 You can build TMX in a few steps :
