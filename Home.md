@@ -1,5 +1,7 @@
 Loads **.tmx** [tiled](http://mapeditor.org) maps in you games.
 
+TMX is intended to be included in your project, then you should add you variables in the structures like bitmap pointers and whatever you need.
+
 ## Dependencies
 
 This project depends on [Zlib](http://zlib.net/), [Jansson](http://www.digip.org/jansson/) and [LibXml2](http://xmlsoft.org).
