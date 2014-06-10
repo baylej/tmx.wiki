@@ -39,3 +39,8 @@ int main(void) {
   return 0;
 }
 ```
+
+## Thread Safety
+
+Jansson, Zlib and LibXML2 are all thread safe.
+TMX is thread safe except its `tmx_strerr` function, which uses a global to store the error message.
