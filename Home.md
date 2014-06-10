@@ -26,7 +26,7 @@ See the [Building on windows](wiki/Building-on-windows) wiki page.
 ## Usage
 
 ```c
-#include <tmx/tmx.h>
+#include <tmx.h>
 
 int main(void) {
   tmx_map map = tmx_load("path/map.tmx");
