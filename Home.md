@@ -1,6 +1,6 @@
-Loads **.tmx** [tiled](http://mapeditor.org) maps in you games.
+Loads **.tmx** [tiled](http://mapeditor.org) maps in your games.
 
-TMX is intended to be included in your project, then you should add you variables in the structures like bitmap pointers and whatever you need.
+TMX is intended to be included in your project, then you should add your variables in the structures like bitmap pointers and whatever you need.
 
 ## Dependencies
 
