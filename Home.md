@@ -27,7 +27,7 @@ See the [Building on windows](wiki/Building-on-windows) wiki page.
 #include <tmx.h>
 
 int main(void) {
-  tmx_map map = tmx_load("path/map.tmx");
+  tmx_map *map = tmx_load("path/map.tmx");
   if (!map) {
     tmx_perror("tmx_load");
     return 1;
