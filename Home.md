@@ -1,25 +1,8 @@
-Loads **.tmx** [tiled](http://mapeditor.org) maps in your games.
+A portable C library to load [tiled](http://mapeditor.org) maps in your games.
 
-## Dependencies
+## Dependencies (optional)
 
 This project depends on [Zlib](http://zlib.net/), [Jansson](http://www.digip.org/jansson/) and [LibXml2](http://xmlsoft.org).
-
-## Compiling
-This project uses [cmake](http://cmake.org) as a *build system* builder.
-You can either use cmake or cmake-gui.
-
-You can disable XML support by setting `WANT_XML` to *off*, the same way with `WANT_JSON` you can disable JSON support.
-
-### On linux :
-
-    mkdir build
-    cd build
-    cmake ..
-    make && make install
-
-### On windows :
-
-See the [Building on windows](wiki/Building-on-windows) wiki page.
 
 ## Usage
 
@@ -37,6 +20,27 @@ int main(void) {
   return 0;
 }
 ```
+
+## Data-Structure
+
+![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/yZBB3Xu.png)
+
+## Compiling
+This project uses [cmake](http://cmake.org) as a *build system* builder.
+You can either use cmake or cmake-gui.
+
+You can disable XML support by setting `WANT_XML` to *off*, the same way with `WANT_JSON` you can disable JSON support.
+
+### On linux :
+
+    mkdir build
+    cd build
+    cmake ..
+    make && make install
+
+### On windows :
+
+See the [Building on windows](wiki/Building-on-windows) wiki page.
 
 ## Thread Safety
 
