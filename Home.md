@@ -27,6 +27,8 @@ See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-m
 
 ![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/yZBB3Xu.png)
 
+View [fullres](http://i.imgur.com/yZBB3Xu.png).
+
 ## Compiling
 This project uses [cmake](http://cmake.org) as a *build system* builder.
 You can either use cmake or cmake-gui.
