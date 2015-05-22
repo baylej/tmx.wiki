@@ -23,6 +23,8 @@ int main(void) {
 
 ## Data-Structure
 
+See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-map-format/).
+
 ![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/yZBB3Xu.png)
 
 ## Compiling
