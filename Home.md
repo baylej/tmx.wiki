@@ -30,8 +30,9 @@ See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-m
 View [fullres](http://i.imgur.com/yZBB3Xu.png).
 
 ## Compiling
+
 This project uses [cmake](http://cmake.org) as a *build system* builder.
-You can either use cmake or cmake-gui.
+You can either use cmake, ccmake or cmake-gui.
 
 You can disable XML support by setting `WANT_XML` to *off*, the same way with `WANT_JSON` you can disable JSON support.
 
