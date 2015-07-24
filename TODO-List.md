@@ -6,7 +6,7 @@ Pick an open issue and fix it: [Issues](https://github.com/baylej/tmx/issues).
 
 ### Add support for new data
 
-See the [TMX Map Format](https://github.com/bjorn/tiled/wiki/TMX-Map-Format).
+See the [TMX Map Format](http://doc.mapeditor.org/reference/tmx-map-format/).
 
 Tiled 0.11.0
 * Added `hexagonal` to the supported values for the `orientation` attribute on the map element. This also adds `staggerindex` (even or odd) and `staggerdirection` (rows or columns) and `hexsidelength` (integer value) attributes to the map element, in order to support the many variations of staggered hexagonal.
