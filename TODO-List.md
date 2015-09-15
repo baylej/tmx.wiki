@@ -14,4 +14,4 @@ Tiled 0.11
 * Added an `id` attribute to the object element, which stores a map-unique ID of the object.
 
 Tiled 0.13
-* Added tilecount property to TMX, JSON and Lua map formats ( bjorn/tiled#806 )
+* Added tilecount property to TMX, JSON and Lua map formats ([#806](https://github.com/bjorn/tiled/issues/806))
