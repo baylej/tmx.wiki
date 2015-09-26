@@ -1,8 +1,16 @@
 A portable C library to load [tiled](http://mapeditor.org) maps in your games.
 
-## Dependencies (optional)
+## Dependencies
 
-This project depends on [Zlib](http://zlib.net/), [Jansson](http://www.digip.org/jansson/) and [LibXml2](http://xmlsoft.org).
+This project depends on [LibXml2](http://xmlsoft.org) and [Zlib](http://zlib.net/)(optional).
+
+## Data-Structure
+
+See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-map-format/).
+
+![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/yZBB3Xu.png)
+
+View [fullres](http://i.imgur.com/yZBB3Xu.png).
 
 ## Usage
 
@@ -21,20 +29,14 @@ int main(void) {
 }
 ```
 
-## Data-Structure
-
-See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-map-format/).
-
-![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/yZBB3Xu.png)
-
-View [fullres](http://i.imgur.com/yZBB3Xu.png).
+See the dumper example (`examples/dumper/dumper.c`) for an in-depth usage of TMX.
 
 ## Compiling
 
 This project uses [cmake](http://cmake.org) as a *build system* builder.
 You can either use cmake, ccmake or cmake-gui.
 
-You can disable XML support by setting `WANT_XML` to *off*, the same way with `WANT_JSON` you can disable JSON support.
+You can disable ZLIB(compression) support by setting `WANT_ZLIB` to *off*.
 
 ### On linux :
 
@@ -49,5 +51,5 @@ See the [Building on windows](wiki/Building-on-windows) wiki page.
 
 ## Thread Safety
 
-Jansson, Zlib and LibXML2 are all thread safe.
+Both LibXML2 and Zlib are thread safe.
 TMX is thread safe except its `tmx_strerr` function, which uses a global to store the error message.
