@@ -124,23 +124,6 @@ struct _tmx_map { /* <map> (Head of the data structure) */
 };
 ```
 
-## Usage
-
-```c
-#include <tmx.h>
-
-int main(void) {
-  tmx_map *map = tmx_load("path/map.tmx");
-  if (!map) {
-    tmx_perror("tmx_load");
-    return 1;
-  }
-  /* ... */
-  tmx_free(map);
-  return 0;
-}
-```
-
 ## Functions
 ```c
 /* Load a map and return the head of the data structure
@@ -162,6 +145,23 @@ void tmx_perror(const char*);
 
 /* return the error message for the current value of `tmx_errno` */
 const char* tmx_strerr(void);
+```
+
+## Usage
+
+```c
+#include <tmx.h>
+
+int main(void) {
+  tmx_map *map = tmx_load("path/map.tmx");
+  if (!map) {
+    tmx_perror("tmx_load");
+    return 1;
+  }
+  /* ... */
+  tmx_free(map);
+  return 0;
+}
 ```
 
 See the dumper example ([`examples/dumper/dumper.c`](https://github.com/baylej/tmx/blob/master/examples/dumper/dumper.c)) for an in-depth usage of TMX.
