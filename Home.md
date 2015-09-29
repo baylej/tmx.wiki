@@ -125,6 +125,7 @@ struct _tmx_map { /* <map> (Head of the data structure) */
 ```
 
 ## Functions
+
 ```c
 /* Load a map and return the head of the data structure
    returns NULL if an error occured and set tmx_errno */
@@ -145,6 +146,24 @@ void tmx_perror(const char*);
 
 /* return the error message for the current value of `tmx_errno` */
 const char* tmx_strerr(void);
+```
+
+## Behaviors
+
+change the alloc and free functions of TMX and ZLIB and LibXml2:
+```c
+/* Custom realloc and free function
+   Please modify these values once before you use tmx_load */
+extern void* (*tmx_alloc_func) (void *address, size_t len); /* realloc */
+extern void  (*tmx_free_func ) (void *address);             /* free */
+```
+
+TMX can load images referenced in the map:
+```c
+/* load/free tmx_image->resource_image, you should set this if you want
+   the library to load/free images */
+extern void* (*tmx_img_load_func) (const char *path);
+extern void  (*tmx_img_free_func) (void *address);
 ```
 
 ## Usage
