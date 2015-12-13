@@ -1,2 +1,2 @@
 Need more help?
-Talk with me using [TOX](http://tox.chat), My ID is ```174A2382ED14A94C2EBBCBF092F945EBAA221A54EAD33C891147FF3A38583041DAF97FE5679D```
+Talk with me on IRC: [irc://irc.freenode.net/tiled](https://webchat.freenode.net/?channels=tiled)
