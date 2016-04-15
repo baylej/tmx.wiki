@@ -6,9 +6,9 @@ TMX parses the map and loads everything into a public datastructure, then it's u
 
 See the [TMX map format reference page](http://doc.mapeditor.org/reference/tmx-map-format/).
 
-![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/vDkHZQ2.png)
+![Describes the datastructure with an UML-like diagram.](http://i.imgur.com/XAecznn.png)
 
-View [fullres](http://i.imgur.com/vDkHZQ2.png).
+View [fullres](http://i.imgur.com/XAecznn.png).
 
 ```c
 enum tmx_map_orient {O_NONE, O_ORT, O_ISO, O_STA, O_HEX};
