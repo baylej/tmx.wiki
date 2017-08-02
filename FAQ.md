@@ -1,8 +1,9 @@
 # Frequently asked questions
 
-### Can I incorporate TMX's source files directly in my project?
+### Can I incorporate source files of libTMX directly in my project?
 
-Yes. And it should work as-is without anything else to do.
+Yes. And it should work as-is without anything else to do.  
+Example: [Adding libTMX v1.0.0 to a C++ game project](https://github.com/faod/ld39/commit/21c3a12008b0be91dd94c4ad5ff0a2775142a0be).
 
 ### Is there compatibility issues between versions of this library and versions of Tiled
 
