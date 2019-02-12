@@ -1,5 +1,7 @@
 # TMX Documentation
 
+> A new and better documentation will soon be available, [preview available here!](http://libtmx.rtfd.io/)
+
 TMX parses the map and loads everything into a public datastructure, then it's up to you to browse the datastructure.
 
 ## Datastructure
